@@ -543,6 +543,7 @@ const s = StyleSheet.create({
 
   // Weight
   weightCard: { gap: 12, backgroundColor: SURFACE },
+  weightCardHeader: { flexDirection: 'row', justifyContent: 'space-between', alignItems: 'center', gap: 8 },
   weightCardTitle: { fontSize: 15, fontWeight: '700', color: '#fff' },
   weightCardSub: { fontSize: 11.5, color: TEXT_SECONDARY },
   weightTrendText: { fontSize: 11.5, color: TEXT_SECONDARY },
